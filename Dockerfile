@@ -1,6 +1,6 @@
 # Image légère : Node.js 24 LTS (SQLite intégré via node:sqlite), aucune dépendance npm.
 # Version et empreinte épinglées : Dependabot propose les mises à jour (voir .github/dependabot.yml).
-FROM node:24.22.2-alpine3.24@sha256:8a32c8cf649a49915a66e81e7a609223c708d0adabf288ee3f4077d765542f85
+FROM node:24.23.0-alpine3.24@sha256:da569d43a16b0fb87cfd57abdbf55e8bf7175a19683ebca4328bbddb68061a4c
 
 ENV NODE_ENV=production \
     NODE_OPTIONS=--disable-warning=ExperimentalWarning \
